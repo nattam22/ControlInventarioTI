@@ -59,5 +59,23 @@ namespace ControlInventarioTI
             wdwReporte.ShowDialog();
 
         }
+        private void Listar_Click(object sender, RoutedEventArgs e)
+        {
+            Listar ventanaListar = new Listar(conn);
+            ventanaListar.ShowDialog();
+        }
+
+        private void Buscar_Click(object sender, RoutedEventArgs e)
+        {
+            Buscar ventanaBuscar = new Buscar(conn);
+            ventanaBuscar.ShowDialog();
+        }
+
+        private void ReporteCategoria_Click(object sender, RoutedEventArgs e)
+        {
+            ReporteCategoria ventanaReporteCat = new ReporteCategoria(conn);
+            ventanaReporteCat.ShowDialog();
+        }
+
     }
 }

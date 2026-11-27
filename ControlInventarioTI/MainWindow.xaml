@@ -11,16 +11,27 @@
             <Menu DockPanel.Dock="Top" Background="#FFE2EDD7" Height="20">
                 <MenuItem Header="Operaciones">
                     <MenuItem Header="Insertar"
-                      x:Name="mnInsertar"
-                      Click="Insertar_Click"/>
+                              x:Name="mnInsertar"
+                              Click="Insertar_Click"/>
                     <MenuItem Header="Eliminar"
                               x:Name="mnEliminar"
                               Click="Eliminar_Click"/>
+                    <!-- opciones -->
+                    <MenuItem Header="Listar"
+                              x:Name="mnListar"
+                              Click="Listar_Click"/>
+                    <MenuItem Header="Buscar"
+                              x:Name="mnBuscar"
+                              Click="Buscar_Click"/>
                 </MenuItem>
                 <MenuItem Header="_Reportes">
                     <MenuItem Header="Reporte RDLC General"
-               x:Name="mnReporte"
-               Click="Reporte_Click"/>
+                              x:Name="mnReporte"
+                              Click="Reporte_Click"/>
+                    <!-- reporte -->
+                    <MenuItem Header="Reporte RDLC por Categoría"
+                              x:Name="mnReporteCategoria"
+                              Click="ReporteCategoria_Click"/>
                 </MenuItem>
             </Menu>
         </DockPanel>
