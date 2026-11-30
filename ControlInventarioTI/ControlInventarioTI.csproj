@@ -108,13 +108,8 @@
       <SubType>Code</SubType>
     </Compile>
     <Page Include="Modificar.xaml">
-<<<<<<< Updated upstream
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
-=======
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
->>>>>>> Stashed changes
     </Page>
     <Page Include="Properties\Eliminar.xaml">
       <SubType>Designer</SubType>
@@ -129,13 +124,8 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="ReporteOrdenado.xaml">
-<<<<<<< Updated upstream
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
-=======
-      <SubType>Designer</SubType>
-      <Generator>MSBuild:Compile</Generator>
->>>>>>> Stashed changes
     </Page>
   </ItemGroup>
   <ItemGroup>
