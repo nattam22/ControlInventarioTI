@@ -13,21 +13,37 @@
                     <MenuItem Header="Insertar"
                       x:Name="mnInsertar"
                       Click="Insertar_Click"/>
+                    
                     <MenuItem Header="Eliminar"
                               x:Name="mnEliminar"
                               Click="Eliminar_Click"/>
+<<<<<<< Updated upstream
                     <MenuItem Header="Modificar" 
                               x:Name="mnModificar" 
+=======
+                    
+                    <MenuItem Header="Modificar"
+                              x:Name="Modificar"
+>>>>>>> Stashed changes
                               Click="Modificar_Click"/>
                 </MenuItem>
-                <MenuItem Header="_Reportes">
+                <MenuItem Header="_Reportes" Click="MenuItem_Click">
                     <MenuItem Header="Reporte RDLC General"
+<<<<<<< Updated upstream
                x:Name="mnReporte"
                Click="Reporte_Click"/>
 
                     <MenuItem Header="Reporte Ordenado"
                           x:Name="mnReporteOrdenado" 
                           Click="ReporteOrdenado_Click"/>
+=======
+                       x:Name="mnReporte"
+                       Click="Reporte_Click"/>
+                    
+                    <MenuItem Header="Reporte RDLC Ordenado"
+                        x:Name="mnReporteOrdenado"
+                        Click="ReporteOrdenado_Click"/>
+>>>>>>> Stashed changes
                 </MenuItem>
             </Menu>
         </DockPanel>

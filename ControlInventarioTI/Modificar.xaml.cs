@@ -55,9 +55,15 @@ namespace ControlInventarioTI
                     txtMarca.Text = reader.GetString(1);
                     txtModelo.Text = reader.GetString(2).ToString();
                     txtEquipo.Text = reader.GetString(3).ToString();
+<<<<<<< Updated upstream
                     txtCompra.Text = reader.GetString(4);
                     txtPrecio.Text = reader.GetDouble(5).ToString();
                     reader.Close(); 
+=======
+                    txtCompra.Text = reader.GetString(4).ToString();
+                    txtPrecio.Text = reader.GetDouble(5).ToString();
+                    reader.Close();
+>>>>>>> Stashed changes
                     txtID.IsReadOnly = true;
                 }
                 else
