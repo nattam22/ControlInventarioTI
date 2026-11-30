@@ -55,8 +55,8 @@ namespace ControlInventarioTI
                     txtMarca.Text = reader.GetString(1);
                     txtModelo.Text = reader.GetString(2).ToString();
                     txtEquipo.Text = reader.GetString(3).ToString();
-                    txtCompra.Text = reader.GetDateTime(4).ToString("dd/MM/yyyy");
-                    txtPrecio.Text = reader.GetDecimal(5).ToString();
+                    txtCompra.Text = reader.GetString(4);
+                    txtPrecio.Text = reader.GetDouble(5).ToString();
                     reader.Close(); 
                     txtID.IsReadOnly = true;
                 }

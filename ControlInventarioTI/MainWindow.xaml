@@ -16,11 +16,18 @@
                     <MenuItem Header="Eliminar"
                               x:Name="mnEliminar"
                               Click="Eliminar_Click"/>
+                    <MenuItem Header="Modificar" 
+                              x:Name="mnModificar" 
+                              Click="Modificar_Click"/>
                 </MenuItem>
                 <MenuItem Header="_Reportes">
                     <MenuItem Header="Reporte RDLC General"
                x:Name="mnReporte"
                Click="Reporte_Click"/>
+
+                    <MenuItem Header="Reporte Ordenado"
+                          x:Name="mnReporteOrdenado" 
+                          Click="ReporteOrdenado_Click"/>
                 </MenuItem>
             </Menu>
         </DockPanel>

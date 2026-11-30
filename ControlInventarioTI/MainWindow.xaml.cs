@@ -59,5 +59,17 @@ namespace ControlInventarioTI
             wdwReporte.ShowDialog();
 
         }
+        private void Modificar_Click(object sender, RoutedEventArgs e)
+        {
+            Modificar wdwModificar = new Modificar(conn);
+            wdwModificar.ShowDialog();
+
+        }
+        private void ReporteOrdenado_Click(object sender, RoutedEventArgs e)
+        {
+            ReporteOrdenado wdwReporteOrd = new ReporteOrdenado(conn);
+            wdwReporteOrd.ShowDialog();
+
+        }
     }
 }
