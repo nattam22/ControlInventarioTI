@@ -116,7 +116,6 @@ namespace ControlInventarioTI.Properties
                 MessageBox.Show("No existe ningun registro con ese ID\n\n" + ex.Message);
             }
         }
-
         private void btn_Cancelar(object sender, RoutedEventArgs e)
         {
             Panel.Visibility = Visibility.Collapsed;
