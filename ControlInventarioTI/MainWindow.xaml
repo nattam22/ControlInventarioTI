@@ -14,10 +14,19 @@
                       x:Name="mnInsertar"
                       Click="Insertar_Click"/>
                     
+                              x:Name="mnInsertar"
+                              Click="Insertar_Click"/>
                     <MenuItem Header="Eliminar"
                               x:Name="mnEliminar"
                               Click="Eliminar_Click"/>
 <<<<<<< Updated upstream
+                    <!-- opciones -->
+                    <MenuItem Header="Listar"
+                              x:Name="mnListar"
+                              Click="Listar_Click"/>
+                    <MenuItem Header="Buscar"
+                              x:Name="mnBuscar"
+                              Click="Buscar_Click"/>
                     <MenuItem Header="Modificar" 
                               x:Name="mnModificar" 
 =======
