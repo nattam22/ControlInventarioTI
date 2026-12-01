@@ -29,7 +29,7 @@
 
             
             <Label Content="Id" Grid.Row="0" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,0,25,0" VerticalAlignment="Center" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD6D2E5" BorderBrush="Black"/>
-            <Label Content="Marca" Grid.Row="1" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,0,25,0" VerticalAlignment="Center" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD6D2E5" BorderBrush="Black"/>
+            <Label Content="Marca" Grid.Row="1" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,0,25,0" VerticalAlignment="Center" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD6D2E5" BorderBrush="Black" RenderTransformOrigin="0.143,0.497"/>
             <Label Content="Modelo" Grid.Row="2" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,0,25,0" VerticalAlignment="Center" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD6D2E5" BorderBrush="Black"/>
             <Label Content="Tipo de Equipo" Grid.Row="3" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,0,25,0" VerticalAlignment="Center" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD6D2E5" BorderBrush="Black"/>
             <Label Content="Fecha de compra" Grid.Row="4" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,0,25,0" VerticalAlignment="Center" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD6D2E5" BorderBrush="Black"/>

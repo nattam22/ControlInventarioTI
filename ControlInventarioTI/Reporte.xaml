@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:ControlInventarioTI"
         xmlns:wfi="clr-namespace:System.Windows.Forms.Integration;assembly=WindowsFormsIntegration" 
         mc:Ignorable="d"
-        Title="Reporte" Height="450" Width="800">
+        Title="Reporte RDLC General" Height="450" Width="800">
     <Grid>
         <wfi:WindowsFormsHost Name="contenedor"/>
     </Grid>
