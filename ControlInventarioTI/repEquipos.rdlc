@@ -452,7 +452,7 @@
               <Border>
                 <Style>None</Style>
               </Border>
-              <BackgroundColor>Yellow</BackgroundColor>
+              <BackgroundColor>Plum</BackgroundColor>
             </Style>
           </Rectangle>
           <Rectangle Name="Rectangle3">
@@ -466,7 +466,7 @@
               <Border>
                 <Style>None</Style>
               </Border>
-              <BackgroundColor>Yellow</BackgroundColor>
+              <BackgroundColor>Plum</BackgroundColor>
             </Style>
           </Rectangle>
           <Rectangle Name="Rectangle5">
@@ -480,7 +480,7 @@
               <Border>
                 <Style>None</Style>
               </Border>
-              <BackgroundColor>Yellow</BackgroundColor>
+              <BackgroundColor>Plum</BackgroundColor>
             </Style>
           </Rectangle>
           <Textbox Name="Textbox11">
@@ -514,7 +514,7 @@
               <Border>
                 <Style>None</Style>
               </Border>
-              <BackgroundColor>Yellow</BackgroundColor>
+              <BackgroundColor>Plum</BackgroundColor>
               <PaddingLeft>2pt</PaddingLeft>
               <PaddingRight>2pt</PaddingRight>
               <PaddingTop>2pt</PaddingTop>
@@ -546,7 +546,7 @@
           <Border>
             <Style>None</Style>
           </Border>
-          <BackgroundColor>Orange</BackgroundColor>
+          <BackgroundColor>CornflowerBlue</BackgroundColor>
         </Style>
       </Rectangle>
       <Rectangle Name="Rectangle4">
@@ -559,7 +559,7 @@
           <Border>
             <Style>None</Style>
           </Border>
-          <BackgroundColor>Yellow</BackgroundColor>
+          <BackgroundColor>Plum</BackgroundColor>
         </Style>
       </Rectangle>
     </ReportItems>
