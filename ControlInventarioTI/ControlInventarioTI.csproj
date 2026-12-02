@@ -97,6 +97,7 @@
     <Compile Include="Reporte.xaml.cs">
       <DependentUpon>Reporte.xaml</DependentUpon>
     </Compile>
+    <Compile Include="ReporteCategoria.xaml.cs" />
     <Compile Include="ReporteOrdenado.xaml.cs">
       <DependentUpon>ReporteOrdenado.xaml</DependentUpon>
     </Compile>
@@ -136,6 +137,10 @@
     <Page Include="Reporte.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ReporteCategoria.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
     </Page>
     <Page Include="ReporteOrdenado.xaml">
       <Generator>MSBuild:Compile</Generator>
