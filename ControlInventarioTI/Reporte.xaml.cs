@@ -79,5 +79,8 @@ namespace ControlInventarioTI
             }
             return equipos;
         }
+
+        
+
     }
 }

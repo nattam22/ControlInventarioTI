@@ -59,34 +59,33 @@ namespace ControlInventarioTI
             wdwReporte.ShowDialog();
 
         }
-        private void Listar_Click(object sender, RoutedEventArgs e)
-        {
-            Listar ventanaListar = new Listar(conn);
-            ventanaListar.ShowDialog();
-        }
+<<<<<<< Updated upstream
+=======
 
-        private void Buscar_Click(object sender, RoutedEventArgs e)
-        {
-            Buscar ventanaBuscar = new Buscar(conn);
-            ventanaBuscar.ShowDialog();
-        }
-
-        private void ReporteCategoria_Click(object sender, RoutedEventArgs e)
-        {
-            ReporteCategoria ventanaReporteCat = new ReporteCategoria(conn);
-            ventanaReporteCat.ShowDialog();
-        }
-
+>>>>>>> Stashed changes
         private void Modificar_Click(object sender, RoutedEventArgs e)
         {
             Modificar wdwModificar = new Modificar(conn);
             wdwModificar.ShowDialog();
+<<<<<<< Updated upstream
 
         }
         private void ReporteOrdenado_Click(object sender, RoutedEventArgs e)
         {
             ReporteOrdenado wdwReporteOrd = new ReporteOrdenado(conn);
             wdwReporteOrd.ShowDialog();
+=======
+        }
+
+        private void ReporteOrdenado_Click(object sender, RoutedEventArgs e)
+        {
+            ReporteOrdenado wdwReporteOrdenado = new ReporteOrdenado(conn);
+            wdwReporteOrdenado.ShowDialog();
+        }
+
+        private void MenuItem_Click(object sender, RoutedEventArgs e)
+        {
+>>>>>>> Stashed changes
 
         }
     }
