@@ -16,41 +16,41 @@
                     Padding="15"
                     BorderBrush="#DCE5F1"
                     BorderThickness="1">
-                    <StackPanel Background="#FFE8F3F6">
+                    <StackPanel Background="#FFE3E1D5">
                         <Label Content="Operaciones"
                            FontSize="20"
                            FontWeight="Black"
-                           Background="#FFD2DEE5"
+                           Background="#FFCCC2D7" 
                            HorizontalContentAlignment="Center"
                            Margin="0,10,0,12"/>
 
                         <Button Content="Insertar"
                             x:Name="mnInsertar"
                             Click="Insertar_Click"
-                            Height="32" Background="#FFB7EDED"
+                            Height="32" Background="#FFD6D2E5"
                             Margin="0,0,0,6" Width="170"/>
 
                         <Button Content="Eliminar" x:Name="mnEliminar" Click="Eliminar_Click"
                             Height="32"
-                            Margin="0,0,0,6" Width="170" Background="#FFB7EDED"/>
+                            Margin="0,0,0,6" Width="170" Background="#FFD6D2E5"/>
 
                         <Button Content="Listar"
                             x:Name="mnListar"
                             Click="Listar_Click"
                             Height="32"
-                            Margin="0,0,0,6" Width="170" Background="#FFB7EDED"/>
+                            Margin="0,0,0,6" Width="170" Background="#FFD6D2E5"/>
 
                         <Button Content="Buscar"
                             x:Name="mnBuscar"
                             Click="Buscar_Click"
                             Height="32"
-                            Margin="0,0,0,6" Width="170" Background="#FFB7EDED"/>
+                            Margin="0,0,0,6" Width="170" Background="#FFD6D2E5"/>
 
                         <Button Content="Modificar"
                             x:Name="mnModificar"
                             Click="Modificar_Click"
                             Height="32"
-                            Margin="0,0,0,10" Width="170" Background="#FFB7EDED" />
+                            Margin="0,0,0,10" Width="170" Background="#FFD6D2E5" />
                     </StackPanel>
                 </Border>
 
@@ -62,11 +62,11 @@
                     BorderThickness="1">
 
 
-                    <StackPanel Background="#FFE8F3F6">
+                    <StackPanel Background="#FFE3E1D5">
                         <Label Content="Reportes"
                            FontSize="20"
                            FontWeight="Black"
-                           Background="#FFD2DEE5"
+                           Background="#FFCCC2D7" 
                            HorizontalContentAlignment="Center"
                            Margin="0,10,0,12"/>
 
@@ -74,19 +74,19 @@
                             x:Name="mnReporte"
                             Click="Reporte_Click"
                             Height="32"
-                            Margin="0,0,0,6" Width="170" Background="#FFB7EDED"/>
+                            Margin="0,0,0,6" Width="170" Background="#FFD6D2E5"/>
 
                         <Button Content="Reporte RDLC por Categoría"
                             x:Name="mnReporteCategoria"
                             Click="ReporteCategoria_Click"
                             Height="32"
-                            Margin="0,0,0,6" Width="170" Background="#FFB7EDED"/>
+                            Margin="0,0,0,6" Width="170" Background="#FFD6D2E5"/>
 
                         <Button Content="Reporte RDLC Ordenado"
                             x:Name="mnReporteOrdenado"
                             Click="ReporteOrdenado_Click"
                             Height="32"
-                            Margin="0,0,0,10" Width="170" Background="#FFB7EDED"/>
+                            Margin="0,0,0,10" Width="170" Background="#FFD6D2E5"/>
                     </StackPanel>
                 </Border>
             </UniformGrid>
