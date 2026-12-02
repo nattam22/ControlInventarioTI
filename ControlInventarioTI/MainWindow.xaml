@@ -9,7 +9,7 @@
     <Grid>
         <Grid>
             <UniformGrid Columns="2">
-                <!-- Operaciones -->
+                
                 <Border Background="White"
                     CornerRadius="15"
                     Margin="10"
