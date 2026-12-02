@@ -78,7 +78,13 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="Buscar.xaml.cs">
+      <DependentUpon>Buscar.xaml</DependentUpon>
+    </Compile>
     <Compile Include="Equipo.cs" />
+    <Compile Include="Listar.xaml.cs">
+      <DependentUpon>Listar.xaml</DependentUpon>
+    </Compile>
     <Compile Include="Modificar.xaml.cs">
       <DependentUpon>Modificar.xaml</DependentUpon>
     </Compile>
@@ -95,6 +101,14 @@
       <DependentUpon>ReporteOrdenado.xaml</DependentUpon>
     </Compile>
     <Compile Include="SqlServerTypes\Loader.cs" />
+    <Page Include="Buscar.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Listar.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>

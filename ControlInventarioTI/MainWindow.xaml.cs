@@ -15,8 +15,6 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-
-
 namespace ControlInventarioTI
 {
     /// <summary>
@@ -25,6 +23,7 @@ namespace ControlInventarioTI
     public partial class MainWindow : Window
     {
         SqlConnection conn = new SqlConnection();
+
         public MainWindow()
         {
             InitializeComponent();
@@ -57,36 +56,39 @@ namespace ControlInventarioTI
         {
             Reporte wdwReporte = new Reporte(conn);
             wdwReporte.ShowDialog();
-
         }
-<<<<<<< Updated upstream
-=======
 
->>>>>>> Stashed changes
         private void Modificar_Click(object sender, RoutedEventArgs e)
         {
             Modificar wdwModificar = new Modificar(conn);
             wdwModificar.ShowDialog();
-<<<<<<< Updated upstream
-
         }
+
         private void ReporteOrdenado_Click(object sender, RoutedEventArgs e)
         {
             ReporteOrdenado wdwReporteOrd = new ReporteOrdenado(conn);
             wdwReporteOrd.ShowDialog();
-=======
-        }
-
-        private void ReporteOrdenado_Click(object sender, RoutedEventArgs e)
-        {
-            ReporteOrdenado wdwReporteOrdenado = new ReporteOrdenado(conn);
-            wdwReporteOrdenado.ShowDialog();
         }
 
         private void MenuItem_Click(object sender, RoutedEventArgs e)
         {
->>>>>>> Stashed changes
+        }
+        private void Listar_Click(object sender, RoutedEventArgs e)
+        {
+            Listar wdwListar = new Listar(conn);
+            wdwListar.ShowDialog();
+        }
 
+        private void Buscar_Click(object sender, RoutedEventArgs e)
+        {
+            Buscar wdwBuscar = new Buscar(conn);
+            wdwBuscar.ShowDialog();
+        }
+
+        private void ReporteCategoria_Click(object sender, RoutedEventArgs e)
+        {
+            ReporteCategoria wdwReporteCategoria = new ReporteCategoria(conn);
+            wdwReporteCategoria.ShowDialog();
         }
     }
 }
