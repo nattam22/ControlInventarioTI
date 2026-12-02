@@ -58,7 +58,7 @@ namespace ControlInventarioTI
                 System.Windows.MessageBox.Show("No hay equipos registrados en la categoría: " + categoria, "Sin datos", MessageBoxButton.OK, MessageBoxImage.Information);
             }
 
-            reportViewer.LocalReport.ReportPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "repEquipos.rdlc");
+            reportViewer.LocalReport.ReportPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "ReporteCategoria.rdlc");
             reportViewer.LocalReport.DataSources.Clear();
             reportViewer.LocalReport.DataSources.Add(new ReportDataSource("Equipos", ListaEquipos));
 

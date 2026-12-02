@@ -97,7 +97,9 @@
     <Compile Include="Reporte.xaml.cs">
       <DependentUpon>Reporte.xaml</DependentUpon>
     </Compile>
-    <Compile Include="ReporteCategoria.xaml.cs" />
+    <Compile Include="ReporteCategoria.xaml.cs">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
     <Compile Include="ReporteOrdenado.xaml.cs">
       <DependentUpon>ReporteOrdenado.xaml</DependentUpon>
     </Compile>
@@ -164,6 +166,9 @@
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteCategoria.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </EmbeddedResource>
     <EmbeddedResource Include="repEquipos.rdlc">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
