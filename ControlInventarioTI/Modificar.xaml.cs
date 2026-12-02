@@ -32,7 +32,7 @@ namespace ControlInventarioTI
         private void btnBuscar_Click(object sender, RoutedEventArgs e)
         { 
             SqlCommand cdm;
-            txtMarca.Text = ""; txtModelo.Text = ""; txtEquipo.Text = ""; txtCompra.Text = ""; txtPrecio.Text = "";
+            txtMarca.Text = ""; txtModelo.Text = ""; txtEquipo.Text = ""; dpFechaCompra.Text = ""; txtPrecio.Text = "";
             panel.Visibility = Visibility.Visible;
             try
             {
@@ -55,7 +55,7 @@ namespace ControlInventarioTI
                     txtMarca.Text = reader.GetString(1);
                     txtModelo.Text = reader.GetString(2).ToString();
                     txtEquipo.Text = reader.GetString(3).ToString();
-                    txtCompra.Text = reader.GetString(4);
+                    dpFechaCompra.Text = reader.GetString(4);
                     txtPrecio.Text = reader.GetDouble(5).ToString();
                     reader.Close(); 
                     txtID.IsReadOnly = true;
@@ -83,7 +83,7 @@ namespace ControlInventarioTI
                 string marca = txtMarca.Text;
                 string modelo = txtModelo.Text;
                 string tipoEquipo = txtEquipo.Text;
-                string fechaCompra = txtCompra.Text;
+                string fechaCompra = dpFechaCompra.Text;
                 precio = Convert.ToDouble(txtPrecio.Text);
 
                 string sql = "UPDATE Equipos SET marca=@marca, modelo=@modelo, tipoEquipo=@tipoEquipo, fechaCompra=@fechaCompra, precio=@precio WHERE Id=@id";
@@ -121,40 +121,12 @@ namespace ControlInventarioTI
           txtMarca.Text = "";
           txtModelo.Text = "";
           txtEquipo.Text = "";
-          txtCompra.Text = "";
+          dpFechaCompra.Text = "";
           txtPrecio.Text = "";
             panel.Visibility = Visibility.Collapsed;
             txtID.Text = ""; txtID.IsReadOnly = false;
         }
 
-        private void txtMarca_TextChanged(object sender, TextChangedEventArgs e)
-        {
 
-        }
-
-        private void txtModelo_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
-        }
-
-        private void txtEquipo_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
-        }
-
-        private void txtCompra_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
-        }
-
-        private void txtPrecio_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
-        }
-
-        private void txtID_TextChanged(object sender, TextChangedEventArgs e)
-        {
-
-        }
     }
 }

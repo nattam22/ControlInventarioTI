@@ -24,33 +24,27 @@
                 <RowDefinition Height="*"/>
                 <RowDefinition Height="*"/>
                 <RowDefinition Height="*"/>
-                <RowDefinition Height="*"/>
+                
             </Grid.RowDefinitions>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="344"/>
                 <ColumnDefinition/>
             </Grid.ColumnDefinitions>
 
+            <Label Content="Marca" Grid.Row="0" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,10,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black"/>
+            <Label Content="Modelo" Grid.Row="1" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,10,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black"/>
+            <Label Content="Tipo de Equipo" Grid.Row="2" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,10,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black"/>
+            <Label Content="Fecha de compra" Grid.Row="3" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,10,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black"/>
+            <Label Content="Precio" Grid.Row="4" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,10,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black"/>
 
+            <TextBox x:Name="txtMarca" Grid.Row="0" Grid.Column="1" HorizontalAlignment="Left" Margin="18,12,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25"/>
+            <TextBox x:Name="txtModelo" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" Margin="18,12,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25"/>
+            <TextBox x:Name="txtTipoEquipo" Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" Margin="18,12,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25"/>
+            <TextBox x:Name="txtFechaCompra" Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" Margin="18,12,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25"/>
+            <TextBox x:Name="txtPrecio" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Margin="18,12,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25"/>
 
-            <Label Content="Marca" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,24,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black" Grid.RowSpan="2"/>
-            <Label Content="Modelo" Grid.Row="1" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,24,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black" Grid.RowSpan="2"/>
-            <Label Content="Tipo de Equipo" Grid.Row="2" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,24,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black" Grid.RowSpan="2"/>
-            <Label Content="Fecha de compra" Grid.Row="3" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,24,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black" Grid.RowSpan="2"/>
-            <Label Content="Precio" Grid.Row="4" Grid.Column="0" Width="150" HorizontalAlignment="Right" Margin="0,21,24,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="16" HorizontalContentAlignment="Center" Background="#FFD2DEE5" BorderBrush="Black" Grid.RowSpan="2"/>
-
-
-
-            <TextBox x:Name="txtMarca" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2"/>
-            <TextBox x:Name="txtModelo" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2"/>
-            <TextBox x:Name="txtTipoEquipo" Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2"/>
-            <TextBox x:Name="txtFechaCompra" Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2"/>
-            <TextBox x:Name="txtPrecio" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Margin="18,25,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2"/>
-
-
-            <Button x:Name="btnEliminar" Content="Eliminar" HorizontalAlignment="Left" Margin="226,27,0,0" Grid.Row="5" VerticalAlignment="Top" Background="#FFB7EDED" Width="74" FontSize="16" FontWeight="Bold" Click="btn_Eliminar" Grid.RowSpan="2"/>
-            <Button x:Name="btnCancelar" Content="Cancelar" HorizontalAlignment="Left" Margin="342,27,0,0" Grid.Row="5" VerticalAlignment="Top" Background="#FFB7EDED" Width="74" FontSize="16" FontWeight="Bold" Grid.ColumnSpan="2" Click="btn_Cancelar" Grid.RowSpan="2"/>
-
+            <Button x:Name="btnEliminar" Content="Eliminar" Grid.Row="5" Grid.Column="0" HorizontalAlignment="Right" Margin="0,10,12,0" VerticalAlignment="Top" Background="#FFB7EDED" Width="74" FontSize="16" FontWeight="Bold" Click="btn_Eliminar"/>
+            <Button x:Name="btnCancelar" Content="Cancelar" Grid.Row="5" Grid.Column="1" HorizontalAlignment="Left" Margin="18,10,0,0" VerticalAlignment="Top" Background="#FFB7EDED" Width="74" FontSize="16" FontWeight="Bold" Click="btn_Cancelar"/>
         </Grid>
     </Grid>
 </Window>

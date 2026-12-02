@@ -40,7 +40,7 @@
             <TextBox x:Name="txtMarca" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" Margin="18,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="179" Height="25"/>
             <TextBox x:Name="txtModelo" Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" Margin="18,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="179" Height="25"/>
             <TextBox x:Name="txtTipoEquipo" Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" Margin="18,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="179" Height="25"/>
-            <TextBox x:Name="txtFechaCompra" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Margin="18,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="179" Height="25"/>
+            <DatePicker x:Name="dpFechaCompra" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Margin="18,0,0,0" Text="" VerticalAlignment="Center" Width="179" Height="25"/>
             <TextBox x:Name="txtPrecio" Grid.Row="5" Grid.Column="1" HorizontalAlignment="Left" Margin="18,0,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="179" Height="25"/>
 
             

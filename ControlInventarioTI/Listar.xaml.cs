@@ -51,6 +51,7 @@ namespace ControlInventarioTI
                         listaEquipos.Add(eq);
                     }
                 }
+                txtTotalEquipos.Text = $"Registros: {listaEquipos.Count}";
                 dgEquipos.ItemsSource = listaEquipos;
             }
             catch (SqlException ex)

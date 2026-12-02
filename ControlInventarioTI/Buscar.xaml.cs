@@ -62,7 +62,8 @@ namespace ControlInventarioTI
                         }
                     }
                 }
-
+               
+                txtCoincidencias.Text = $"Coincidencias: {resultados.Count}";
                 dgResultados.ItemsSource = resultados;
 
                 if (resultados.Count == 0)
@@ -79,6 +80,7 @@ namespace ControlInventarioTI
         private void btnLimpiar_Click(object sender, RoutedEventArgs e)
         {
             txtMarca.Text = "";
+            txtCoincidencias.Text = "Coincidencias: 0";
             dgResultados.ItemsSource = null;
         }
 

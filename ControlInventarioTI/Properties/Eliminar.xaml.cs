@@ -125,6 +125,8 @@ namespace ControlInventarioTI.Properties
             txtFechaCompra.Text = "";
             txtPrecio.Text = "";
             txtId.Text = ""; txtId.IsReadOnly = false;
+
+            this.Close();
         }
 
        

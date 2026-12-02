@@ -26,9 +26,7 @@ namespace ControlInventarioTI.Properties
             InitializeComponent();
             this.conn = conn;
         }
-        private void TextBox_TextChanged(object sender, TextChangedEventArgs e)
-        {
-        }
+       
         private void btn_Guardar(object sender, RoutedEventArgs e)
         {
             int Id;
@@ -39,7 +37,7 @@ namespace ControlInventarioTI.Properties
                 string marca = txtMarca.Text;
                 string modelo = txtModelo.Text;
                 string tipoEquipo = txtTipoEquipo.Text;
-                string fechaCompra = txtFechaCompra.Text;
+                string fechaCompra = dpFechaCompra.Text;
                 precio = Convert.ToDouble(txtPrecio.Text);
                 string sql = "INSERT INTO EQUIPOS VALUES (@Id, @marca, @modelo, @tipoEquipo, @fechaCompra, @precio)";
 
@@ -76,9 +74,11 @@ namespace ControlInventarioTI.Properties
             txtMarca.Text = "";
             txtModelo.Text = "";
             txtTipoEquipo.Text = "";
-            txtFechaCompra.Text = "";
+            dpFechaCompra.Text = "";
             txtPrecio.Text = "";
             txtId.Text = ""; txtId.IsReadOnly = false;
+
+            this.Close();
         }
     }
 }
