@@ -45,7 +45,7 @@
             <TextBox x:Name="txtMarca" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2" TextChanged="txtMarca_TextChanged"/>
             <TextBox x:Name="txtModelo" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2" TextChanged="txtModelo_TextChanged"/>
             <TextBox x:Name="txtEquipo" Grid.Row="2" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2" TextChanged="txtEquipo_TextChanged"/>
-            <TextBox x:Name="txtCompra" Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2" TextChanged="txtCompra_TextChanged"/>
+            <DatePicker x:Name="dpFechaCompra" FontSize="16" Grid.Row="3" Grid.Column="1" HorizontalAlignment="Left" Margin="18,27,0,0"  Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2" />
             <TextBox x:Name="txtPrecio" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Margin="18,25,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="180" Height="25" Grid.RowSpan="2" TextChanged="txtPrecio_TextChanged"/>
 
             <Button x:Name="btnGuardar" Content="Guardar" HorizontalAlignment="Left" Margin="226,27,0,0" Grid.Row="5" VerticalAlignment="Top" Background="#FFB7EDED" Width="82" FontSize="16" FontWeight="Bold" Click="btnGuardar_Click" Grid.RowSpan="2"/>
