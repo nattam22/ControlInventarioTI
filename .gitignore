@@ -6,3 +6,7 @@ packages/
 *.suo
 /ControlInventarioTI/repOrdenado.rdlc
 /ControlInventarioTI/repOrdenado.rdlc
+/ControlInventarioTI/MainWindow.xaml.cs
+/ControlInventarioTI/MainWindow.xaml.cs
+/.gitignore
+/ControlInventarioTI/MainWindow.xaml.cs
