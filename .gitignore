@@ -4,3 +4,5 @@ obj/
 packages/
 *.user
 *.suo
+/ControlInventarioTI/repOrdenado.rdlc
+/ControlInventarioTI/repOrdenado.rdlc

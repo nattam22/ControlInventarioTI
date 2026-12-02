@@ -11,6 +11,7 @@
               <TextRun>
                 <Value>Reporte por Precios</Value>
                 <Style>
+                  <FontSize>20pt</FontSize>
                   <FontWeight>Bold</FontWeight>
                 </Style>
               </TextRun>
@@ -28,7 +29,7 @@
           <Border>
             <Style>None</Style>
           </Border>
-          <BackgroundColor>Orange</BackgroundColor>
+          <BackgroundColor>Plum</BackgroundColor>
           <VerticalAlign>Middle</VerticalAlign>
           <PaddingLeft>2pt</PaddingLeft>
           <PaddingRight>2pt</PaddingRight>
@@ -60,7 +61,7 @@
           </TablixColumns>
           <TablixRows>
             <TablixRow>
-              <Height>0.6cm</Height>
+              <Height>0.81167cm</Height>
               <TablixCells>
                 <TablixCell>
                   <CellContents>
@@ -245,7 +246,7 @@
               </TablixCells>
             </TablixRow>
             <TablixRow>
-              <Height>0.6cm</Height>
+              <Height>0.81167cm</Height>
               <TablixCells>
                 <TablixCell>
                   <CellContents>
@@ -275,6 +276,7 @@
                         <PaddingBottom>2pt</PaddingBottom>
                       </Style>
                     </Textbox>
+                    <rd:Selected>true</rd:Selected>
                   </CellContents>
                 </TablixCell>
                 <TablixCell>
@@ -457,9 +459,9 @@
           </TablixMembers>
         </TablixRowHierarchy>
         <DataSetName>repOrdenado</DataSetName>
-        <Top>4.5212cm</Top>
+        <Top>4.0132cm</Top>
         <Left>1.83303cm</Left>
-        <Height>1.2cm</Height>
+        <Height>1.62333cm</Height>
         <Width>15.48683cm</Width>
         <ZIndex>1</ZIndex>
         <Style>
@@ -468,21 +470,6 @@
           </Border>
         </Style>
       </Tablix>
-      <Image Name="Image2">
-        <Source>Embedded</Source>
-        <Value>Imagen</Value>
-        <Sizing>FitProportional</Sizing>
-        <Top>0.66181cm</Top>
-        <Left>16.79575cm</Left>
-        <Height>2.413cm</Height>
-        <Width>2.68817cm</Width>
-        <ZIndex>2</ZIndex>
-        <Style>
-          <Border>
-            <Style>None</Style>
-          </Border>
-        </Style>
-      </Image>
     </ReportItems>
     <Height>3.15in</Height>
     <Style />
