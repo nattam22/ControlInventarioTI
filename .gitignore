@@ -11,3 +11,5 @@ packages/
 /.gitignore
 /ControlInventarioTI/MainWindow.xaml.cs
 /ControlInventarioTI/MainWindow.xaml
+/ControlInventarioTI/Modificar.xaml
+/ControlInventarioTI/MainWindow.xaml
