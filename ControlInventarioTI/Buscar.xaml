@@ -8,16 +8,16 @@
         Title="Buscar Registro por Marca" Height="450" Width="800">
     <Grid>
         <!-- Barra Superior de Búsqueda -->
-        <Grid Margin="61,26,54,0" Background="#FFC2D7CF" VerticalAlignment="Top" Height="46">
+        <Grid Margin="61,26,54,0" Background="#FFCCC2D7" VerticalAlignment="Top" Height="46">
             <Label Content="Marca:" Height="32" Margin="25,0,0,0" FontSize="16" VerticalAlignment="Center" HorizontalAlignment="Left" Foreground="Black" FontWeight="Bold"/>
             <TextBox x:Name="txtMarca" Text="" FontSize="16" Width="170" Height="28" VerticalContentAlignment="Center" HorizontalAlignment="Left" Margin="90,0,0,0"/>
-            <Button x:Name="btnBuscar" Content="Buscar" FontSize="16" FontWeight="Bold" Width="85" Height="28" HorizontalAlignment="Left" Margin="275,0,0,0" Background="#FFB7EDED" Cursor="Hand" Click="btnBuscar_Click"/>
+            <Button x:Name="btnBuscar" Content="Buscar" FontSize="16" FontWeight="Bold" Width="85" Height="28" HorizontalAlignment="Left" Margin="275,0,0,0"  Cursor="Hand" Click="btnBuscar_Click"/>
 
             <Label Content="Buscar" VerticalAlignment="Center" HorizontalAlignment="Right" FontWeight="Bold" FontSize="20" Margin="0,0,35,0"/>
         </Grid>
 
         <!-- Panel de Resultados -->
-        <Grid x:Name="Panel" Background="#FFE8F3F6" Margin="61,86,54,25">
+        <Grid x:Name="Panel" Background="#FFE3E1D5" Margin="61,86,54,25">
             <Grid.RowDefinitions>
                 <RowDefinition Height="*"/>
                 <RowDefinition Height="55"/>
@@ -39,8 +39,8 @@
                 </DataGrid.Columns>
             </DataGrid>
             <TextBlock x:Name="txtCoincidencias" Text="Coincidencias: 0" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,0,0" FontSize="13" FontWeight="SemiBold" Foreground="#FF1F3A3D" Grid.Row="1"/>
-            <Button x:Name="btnLimpiar" Content="Limpiar" Grid.Row="1" HorizontalAlignment="Left" Margin="215,0,0,0" VerticalAlignment="Center" Background="#FFB7EDED" Width="100" Height="30" FontSize="16" FontWeight="Bold" Click="btnLimpiar_Click"/>
-            <Button x:Name="btnCerrar" Content="Cerrar" Grid.Row="1" HorizontalAlignment="Left" Margin="365,0,0,0" VerticalAlignment="Center" Background="#FFB7EDED" Width="100" Height="30" FontSize="16" FontWeight="Bold" Click="btnCerrar_Click"/>
+            <Button x:Name="btnLimpiar" Content="Limpiar" Grid.Row="1" HorizontalAlignment="Left" Margin="215,0,0,0" VerticalAlignment="Center" Background="#FFD8B7ED" Width="100" Height="30" FontSize="16" FontWeight="Bold" Click="btnLimpiar_Click"/>
+            <Button x:Name="btnCerrar" Content="Cerrar" Grid.Row="1" HorizontalAlignment="Left" Margin="365,0,0,0" VerticalAlignment="Center" Background="#FFD8B7ED" Width="100" Height="30" FontSize="16" FontWeight="Bold" Click="btnCerrar_Click"/>
         </Grid>
     </Grid>
 </Window>
